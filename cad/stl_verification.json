@@ -1,0 +1,57 @@
+{
+ "bottom_plate_232mm_snap_hub_265": {
+  "extents": [
+   232.0,
+   232.0,
+   17.8
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 188.53,
+  "zmin": 0.0
+ },
+ "top_plate_264.6mm_flat_snap_socket_print_show-face-down": {
+  "extents": [
+   264.6,
+   264.6,
+   11.1
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 411.66,
+  "zmin": 0.0
+ },
+ "bearing_cage_36_captured_pockets_217mm": {
+  "extents": [
+   217.0,
+   217.0,
+   5.2
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 59.38,
+  "zmin": 0.0
+ },
+ "tapered_roller_print_large-end-down": {
+  "extents": [
+   8.23,
+   8.22,
+   14.88
+  ],
+  "watertight": true,
+  "bodies": 1,
+  "volume_cm3": 0.69,
+  "zmin": 0.0
+ },
+ "rollers_38_standing": {
+  "extents": [
+   92.23,
+   56.22,
+   14.88
+  ],
+  "watertight": true,
+  "bodies": 38,
+  "volume_cm3": 26.21,
+  "zmin": 0.0
+ }
+}
